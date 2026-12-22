@@ -1,0 +1,580 @@
+{
+  "meta": {
+    "title": "محمود عاشور حسن — مؤسس MHG Technology",
+    "description": "محمود عاشور حسن، مطوّر مواقع وتطبيقات ومؤسس MHG Technology. أبني منصات تعليمية وأدوات رقمية للطلاب والمدرسين.",
+    "ogTitle": "محمود عاشور حسن — مؤسس MHG Technology",
+    "ogDescription": "مطوّر مواقع وتطبيقات. منصات تعليمية وأدوات رقمية."
+  },
+  "header": {
+    "brandMark": "MA",
+    "brandName": "محمود عاشور حسن",
+    "cta": "تواصل معايا"
+  },
+  "nav": {
+    "about": "عني",
+    "projects": "مشاريعي",
+    "achievements": "إنجازاتي",
+    "certificates": "شهاداتي",
+    "contact": "تواصل"
+  },
+  "hero": {
+    "eyebrow": "مؤسس MHG Technology",
+    "name": "محمود عاشور حسن",
+    "role": "مؤسس MHG Technology · مطوّر مواقع وتطبيقات",
+    "lead": "أبني مواقع ومنصات تعليمية وتطبيقات موبايل، من الفكرة إلى الكود إلى النشر.",
+    "ctaPrimary": "شوف مشاريعي",
+    "ctaSecondary": "تواصل معايا",
+    "portrait": "portrait.webp",
+    "portraitAlt": "محمود عاشور حسن"
+  },
+  "about": {
+    "kicker": "عني",
+    "title": "طالب في ثانوية عامة، ومطوّر بيبني كل يوم",
+    "text": "أنا محمود عاشور حسن، طالب في الصف الثالث الثانوي من المراغة بسوهاج. أبني مواقع ومنصات تعليمية وتطبيقات موبايل، وأحوّل الأفكار إلى مشاريع حقيقية تخدم الطلاب والمدرسين. أسست <span dir=\"ltr\">MHG Technology</span>، وأتعلم البرمجة باستمرار: بدأت بـ HTML وPHP وPython، ووصلت لتطبيقات الأندرويد بـ Dart.",
+    "facts": [
+      {
+        "id": "f1",
+        "label": "المكان",
+        "value": "المراغة، سوهاج",
+        "ltr": false
+      },
+      {
+        "id": "f2",
+        "label": "الشركة",
+        "value": "MHG Technology",
+        "ltr": true
+      },
+      {
+        "id": "f3",
+        "label": "الشغل",
+        "value": "مواقع ومنصات وتطبيقات",
+        "ltr": false
+      }
+    ]
+  },
+  "projects": {
+    "kicker": "مشاريعي",
+    "title": "مشاريع شغّالة على النت",
+    "items": [
+      {
+        "id": "p1",
+        "title": "GeneralPDF",
+        "titleLtr": true,
+        "tag": "موقع + تطبيق",
+        "desc": "أدوات PDF للطلاب العرب: دمج وتقسيم وضغط الملفات، والتوقيع والتحويل، على الويب وعلى الأندرويد.",
+        "chips": [
+          "React",
+          "Vite",
+          "Android",
+          "Gemini"
+        ],
+        "url": "https://generalpdf-amber.vercel.app",
+        "thumb": "assets/generalpdf.webp",
+        "thumbAlt": "واجهة موقع GeneralPDF"
+      },
+      {
+        "id": "p2",
+        "title": "منصة سنتر بيرفكت",
+        "titleLtr": false,
+        "tag": "منصة تعليمية",
+        "desc": "منصة دروس لغة فرنسية: كورسات وفيديوهات وامتحانات، اشتراكات، وحضور بـ QR.",
+        "chips": [
+          "Supabase",
+          "QR",
+          "Web App"
+        ],
+        "url": "https://mr-hamam-francais.vercel.app",
+        "thumb": "assets/mr-hamam.webp",
+        "thumbAlt": "واجهة منصة مستر همام"
+      },
+      {
+        "id": "p3",
+        "title": "منصة مدرسة المراغة",
+        "titleLtr": false,
+        "tag": "موقع مدرسة",
+        "desc": "موقع مدرسة المراغة الثانوية القديمة: اقتراحات وشكاوى توصل للإدارة، وأرشيف لاتحاد الطلاب.",
+        "chips": [
+          "Supabase",
+          "Google Sign-In",
+          "Cloudflare"
+        ],
+        "url": "https://maragha-school.vercel.app",
+        "thumb": "assets/maragha.webp",
+        "thumbAlt": "واجهة منصة مراغة"
+      },
+      {
+        "id": "p4",
+        "title": "MHG Technology",
+        "titleLtr": true,
+        "tag": "موقع الشركة",
+        "desc": "موقع الشركة: الخدمات والمشاريع ونموذج تواصل، ولوحة إدارة للمحتوى والرسائل.",
+        "chips": [
+          "Cloudflare Pages",
+          "Supabase"
+        ],
+        "url": "https://mhg-technology.pages.dev",
+        "thumb": "assets/mhg.webp",
+        "thumbAlt": "واجهة موقع MHG Technology"
+      }
+    ],
+    "linkLabel": "زيارة المشروع",
+    "visitLabel": "زيارة"
+  },
+  "achievements": {
+    "kicker": "إنجازاتي",
+    "title": "محطات في الطريق",
+    "items": [
+      {
+        "id": "a1",
+        "icon": "medal",
+        "text": "الطالب المثالي على مستوى المدرسة ٢٠٢٦/٢٠٢٧، والأول على مستوى الإدارة"
+      },
+      {
+        "id": "a2",
+        "icon": "users",
+        "text": "أمين اتحاد طلاب المدرسة سنتين، وأمين اتحاد طلاب إدارة المراغة ٢٠٢٦"
+      },
+      {
+        "id": "a3",
+        "icon": "award",
+        "text": "المركز الثاني مكرر على مستوى المحافظة في مسابقة الإبداع والتحول الرقمي — محور تصميم المواقع"
+      },
+      {
+        "id": "a4",
+        "icon": "star",
+        "text": "برنامج قادة مدارس الجمهورية: عضو اللجنة العلمية في نهائي قطاع جنوب الصعيد"
+      },
+      {
+        "id": "a5",
+        "icon": "palette",
+        "text": "رئيس لجنة التصميم والإعلام في مبادرة إرادة شباب مصر (معتمدة من وزارة الشباب والرياضة)"
+      },
+      {
+        "id": "a6",
+        "icon": "sparkle",
+        "text": "برنامج دوي"
+      },
+      {
+        "id": "a7",
+        "icon": "rocket",
+        "text": "مؤسس <span dir=\"ltr\">MHG Technology</span> — و<span dir=\"ltr\">GeneralPDF</span> مشارك في مسابقة المبدع الصغير"
+      },
+      {
+        "id": "a8",
+        "icon": "code",
+        "text": "شهادات برمجة: <span dir=\"ltr\">HTML</span>، <span dir=\"ltr\">PHP</span>، <span dir=\"ltr\">Python</span>، <span dir=\"ltr\">Dart</span>، <span dir=\"ltr\">HTML5</span>"
+      }
+    ]
+  },
+  "certificates": {
+    "kicker": "شهاداتي",
+    "title": "شهادات ودورات",
+    "items": [
+      {
+        "id": "c1",
+        "title": "شهادة تقدير",
+        "desc": "مديرية التربية والتعليم بسوهاج · مسابقة الإبداع والتحول الرقمي ٢٠٢٥/٢٠٢٦ · المركز الثاني مكرر على مستوى المحافظة في محور تصميم المواقع",
+        "image": "assets/certs/creativity.webp",
+        "thumb": "assets/certs/creativity-520.webp"
+      },
+      {
+        "id": "c2",
+        "title": "شهادة تقدير",
+        "desc": "مدرسة المراغة الثانوية القديمة · الطالب المثالي على مستوى المدرسة للعام الدراسي ٢٠٢٦/٢٠٢٧",
+        "image": "assets/certs/model-school.webp",
+        "thumb": "assets/certs/model-school-520.webp"
+      },
+      {
+        "id": "c3",
+        "title": "شهادة إتمام",
+        "desc": "Sohag Academy · دورة HTML5 · ٢٢ يونيو ٢٠٢٦",
+        "image": "assets/certs/html5.webp",
+        "thumb": "assets/certs/html5-520.webp"
+      },
+      {
+        "id": "c4",
+        "title": "سطر — Dart 101",
+        "desc": "مستوى مبتدئ · ٣ ساعات · مايو ٢٠٢٥",
+        "image": "assets/certs/dart101.webp",
+        "thumb": "assets/certs/dart101-520.webp"
+      },
+      {
+        "id": "c5",
+        "title": "سطر — Dart 102",
+        "desc": "مستوى متوسط · يونيو ٢٠٢٥",
+        "image": "assets/certs/dart102.webp",
+        "thumb": "assets/certs/dart102-520.webp"
+      },
+      {
+        "id": "c6",
+        "title": "سطر — Dart 103",
+        "desc": "مستوى متوسط · يونيو ٢٠٢٥",
+        "image": "assets/certs/dart103.webp",
+        "thumb": "assets/certs/dart103-520.webp"
+      },
+      {
+        "id": "c7",
+        "title": "شكر وتقدير",
+        "desc": "مدرسة المراغة الثانوية القديمة · أمين اتحاد طلاب إدارة المراغة التعليمية ٢٠٢٥/٢٠٢٦",
+        "image": "assets/certs/union.webp",
+        "thumb": "assets/certs/union-520.webp"
+      },
+      {
+        "id": "c8",
+        "title": "شكر وتقدير",
+        "desc": "مدرسة المراغة الثانوية القديمة · الطالب المثالي على مستوى الفصل (أكتوبر/نوفمبر)",
+        "image": "assets/certs/class-ideal.webp",
+        "thumb": "assets/certs/class-ideal-520.webp"
+      }
+    ],
+    "dotLabel": "الشهادة",
+    "prevLabel": "الشهادة السابقة",
+    "nextLabel": "الشهادة التالية"
+  },
+  "contact": {
+    "kicker": "تواصل",
+    "title": "خلّينا نشتغل مع بعض",
+    "sub": "لو عندك فكرة موقع أو تطبيق، أو محتاج منصة تعليمية — ابعتلي وهرد عليك.",
+    "items": [
+      {
+        "id": "k1",
+        "icon": "whatsapp",
+        "label": "واتساب",
+        "value": "+20 112 803 2033",
+        "href": "https://wa.me/201128032033?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D9%85%D8%AD%D9%85%D9%88%D8%AF%D8%8C%20%D8%B4%D9%81%D8%AA%20%D8%A7%D9%84%D8%A8%D9%88%D8%B1%D8%AA%D9%81%D9%88%D9%84%D9%8A%D9%88%20%D9%88%D8%AD%D8%A7%D8%A8%D8%A8%20%D8%A3%D8%AA%D9%83%D9%84%D9%85%20%D9%85%D8%B9%D8%A7%D9%83.",
+        "ltr": true
+      },
+      {
+        "id": "k2",
+        "icon": "mail",
+        "label": "البريد",
+        "value": "mhgtechnology94@gmail.com",
+        "href": "mailto:mhgtechnology94@gmail.com",
+        "ltr": true
+      },
+      {
+        "id": "k3",
+        "icon": "tiktok",
+        "label": "تيك توك",
+        "value": "@jor3at.wa3y",
+        "href": "https://tiktok.com/@.jor3at.wa3y",
+        "ltr": true
+      }
+    ]
+  },
+  "footer": {
+    "copyright": "© ٢٠٢٦ محمود عاشور حسن",
+    "brand": "MHG Technology"
+  },
+  "en": {
+    "meta": {
+      "title": "Mahmoud Ashour Hassan — Founder of MHG Technology",
+      "description": "Mahmoud Ashour Hassan — web and app developer, founder of MHG Technology. I build learning platforms and digital tools for students and teachers.",
+      "ogTitle": "Mahmoud Ashour Hassan — Founder of MHG Technology",
+      "ogDescription": "Web and app developer. Learning platforms and digital tools."
+    },
+    "header": {
+      "brandMark": "MA",
+      "brandName": "Mahmoud Ashour Hassan",
+      "cta": "Get in touch"
+    },
+    "nav": {
+      "about": "About",
+      "projects": "Projects",
+      "achievements": "Achievements",
+      "certificates": "Certificates",
+      "contact": "Contact"
+    },
+    "hero": {
+      "eyebrow": "Founder of MHG Technology",
+      "name": "Mahmoud Ashour Hassan",
+      "role": "Founder of MHG Technology · Web & App Developer",
+      "lead": "I build websites, learning platforms and mobile apps — from the first idea, to the code, to launch.",
+      "ctaPrimary": "View my work",
+      "ctaSecondary": "Get in touch",
+      "portrait": "portrait.webp",
+      "portraitAlt": "Mahmoud Ashour Hassan"
+    },
+    "about": {
+      "kicker": "About",
+      "title": "A high-school senior who ships something new every day",
+      "text": "I'm Mahmoud Ashour Hassan, a final-year secondary school student from El Maragha, Sohag. I build websites, learning platforms and mobile apps, and turn ideas into real projects that serve students and teachers. I founded <span dir=\"ltr\">MHG Technology</span> and I keep learning: I started with HTML, PHP and Python, and moved on to Android apps with Dart.",
+      "facts": [
+        {
+          "id": "f1",
+          "label": "Location",
+          "value": "El Maragha, Sohag",
+          "ltr": true
+        },
+        {
+          "id": "f2",
+          "label": "Company",
+          "value": "MHG Technology",
+          "ltr": true
+        },
+        {
+          "id": "f3",
+          "label": "Focus",
+          "value": "Websites, platforms & apps",
+          "ltr": false
+        }
+      ]
+    },
+    "projects": {
+      "kicker": "Projects",
+      "title": "Projects running live",
+      "items": [
+        {
+          "id": "p1",
+          "title": "GeneralPDF",
+          "titleLtr": true,
+          "tag": "Website + App",
+          "desc": "PDF tools for Arab students: merge, split and compress files, sign and convert — on the web and on Android.",
+          "chips": [
+            "React",
+            "Vite",
+            "Android",
+            "Gemini"
+          ],
+          "url": "https://generalpdf-amber.vercel.app",
+          "thumb": "assets/generalpdf.webp",
+          "thumbAlt": "GeneralPDF website interface"
+        },
+        {
+          "id": "p2",
+          "title": "Perfect Center Platform",
+          "titleLtr": true,
+          "tag": "Learning platform",
+          "desc": "A French-language teaching platform: courses, videos and exams, subscriptions, and QR-code attendance.",
+          "chips": [
+            "Supabase",
+            "QR",
+            "Web App"
+          ],
+          "url": "https://mr-hamam-francais.vercel.app",
+          "thumb": "assets/mr-hamam.webp",
+          "thumbAlt": "Perfect Center platform interface"
+        },
+        {
+          "id": "p3",
+          "title": "El Maragha School Platform",
+          "titleLtr": true,
+          "tag": "School website",
+          "desc": "The El Maragha Old Secondary School site: suggestions and complaints that reach the administration, plus a student-union archive.",
+          "chips": [
+            "Supabase",
+            "Google Sign-In",
+            "Cloudflare"
+          ],
+          "url": "https://maragha-school.vercel.app",
+          "thumb": "assets/maragha.webp",
+          "thumbAlt": "El Maragha school platform interface"
+        },
+        {
+          "id": "p4",
+          "title": "MHG Technology",
+          "titleLtr": true,
+          "tag": "Company website",
+          "desc": "The company site: services, projects and a contact form, with an admin panel for content and messages.",
+          "chips": [
+            "Cloudflare Pages",
+            "Supabase"
+          ],
+          "url": "https://mhg-technology.pages.dev",
+          "thumb": "assets/mhg.webp",
+          "thumbAlt": "MHG Technology website interface"
+        }
+      ],
+      "linkLabel": "Visit project",
+      "visitLabel": "Visit"
+    },
+    "achievements": {
+      "kicker": "Achievements",
+      "title": "Milestones so far",
+      "items": [
+        {
+          "id": "a1",
+          "icon": "medal",
+          "text": "Ideal Student of the school for 2026/2027 — and first across the district"
+        },
+        {
+          "id": "a2",
+          "icon": "users",
+          "text": "School student-union president for two years, and president of the El Maragha district student union, 2026"
+        },
+        {
+          "id": "a3",
+          "icon": "award",
+          "text": "Joint second place at governorate level in the Creativity and Digital Transformation competition — website design track"
+        },
+        {
+          "id": "a4",
+          "icon": "star",
+          "text": "National Schools Leaders Programme — member of the science committee at the South Upper Egypt regional final"
+        },
+        {
+          "id": "a5",
+          "icon": "palette",
+          "text": "Head of the design and media committee in the Erada Egyptian youth initiative (accredited by the Ministry of Youth and Sports)"
+        },
+        {
+          "id": "a6",
+          "icon": "sparkle",
+          "text": "Dawi programme"
+        },
+        {
+          "id": "a7",
+          "icon": "rocket",
+          "text": "Founder of <span dir=\"ltr\">MHG Technology</span> — and <span dir=\"ltr\">GeneralPDF</span> was entered in the Little Creator competition"
+        },
+        {
+          "id": "a8",
+          "icon": "code",
+          "text": "Programming certificates: <span dir=\"ltr\">HTML</span>, <span dir=\"ltr\">PHP</span>, <span dir=\"ltr\">Python</span>, <span dir=\"ltr\">Dart</span>, <span dir=\"ltr\">HTML5</span>"
+        }
+      ]
+    },
+    "certificates": {
+      "kicker": "Certificates",
+      "title": "Certificates & courses",
+      "items": [
+        {
+          "id": "c1",
+          "title": "Certificate of Appreciation",
+          "desc": "Sohag Directorate of Education · Creativity and Digital Transformation Competition 2025/2026 · Joint second place at governorate level, website design track",
+          "image": "assets/certs/creativity.webp",
+          "thumb": "assets/certs/creativity-520.webp"
+        },
+        {
+          "id": "c2",
+          "title": "Certificate of Appreciation",
+          "desc": "El Maragha Old Secondary School · Ideal Student of the school, academic year 2026/2027",
+          "image": "assets/certs/model-school.webp",
+          "thumb": "assets/certs/model-school-520.webp"
+        },
+        {
+          "id": "c3",
+          "title": "Certificate of Completion",
+          "desc": "Sohag Academy · HTML5 course · 22 June 2026",
+          "image": "assets/certs/html5.webp",
+          "thumb": "assets/certs/html5-520.webp"
+        },
+        {
+          "id": "c4",
+          "title": "Satr — Dart 101",
+          "desc": "Beginner level · 3 hours · May 2025",
+          "image": "assets/certs/dart101.webp",
+          "thumb": "assets/certs/dart101-520.webp"
+        },
+        {
+          "id": "c5",
+          "title": "Satr — Dart 102",
+          "desc": "Intermediate level · June 2025",
+          "image": "assets/certs/dart102.webp",
+          "thumb": "assets/certs/dart102-520.webp"
+        },
+        {
+          "id": "c6",
+          "title": "Satr — Dart 103",
+          "desc": "Intermediate level · June 2025",
+          "image": "assets/certs/dart103.webp",
+          "thumb": "assets/certs/dart103-520.webp"
+        },
+        {
+          "id": "c7",
+          "title": "Certificate of Thanks",
+          "desc": "El Maragha Old Secondary School · President of the El Maragha Education District student union, 2025/2026",
+          "image": "assets/certs/union.webp",
+          "thumb": "assets/certs/union-520.webp"
+        },
+        {
+          "id": "c8",
+          "title": "Certificate of Thanks",
+          "desc": "El Maragha Old Secondary School · Ideal student of the class (October/November)",
+          "image": "assets/certs/class-ideal.webp",
+          "thumb": "assets/certs/class-ideal-520.webp"
+        }
+      ],
+      "dotLabel": "Certificate",
+      "prevLabel": "Previous certificate",
+      "nextLabel": "Next certificate"
+    },
+    "contact": {
+      "kicker": "Contact",
+      "title": "Let's build something together",
+      "sub": "If you have an idea for a website or an app, or you need a learning platform — send me a message and I'll get back to you.",
+      "items": [
+        {
+          "id": "k1",
+          "icon": "whatsapp",
+          "label": "WhatsApp",
+          "value": "+20 112 803 2033",
+          "href": "https://wa.me/201128032033?text=Hi%20Mahmoud%2C%20I%20saw%20your%20portfolio%20and%20I%27d%20like%20to%20talk%20to%20you.",
+          "ltr": true
+        },
+        {
+          "id": "k2",
+          "icon": "mail",
+          "label": "Email",
+          "value": "mhgtechnology94@gmail.com",
+          "href": "mailto:mhgtechnology94@gmail.com",
+          "ltr": true
+        },
+        {
+          "id": "k3",
+          "icon": "tiktok",
+          "label": "TikTok",
+          "value": "@jor3at.wa3y",
+          "href": "https://tiktok.com/@.jor3at.wa3y",
+          "ltr": true
+        }
+      ]
+    },
+    "footer": {
+      "copyright": "© 2026 Mahmoud Ashour Hassan",
+      "brand": "MHG Technology"
+    },
+    "stats": {
+      "kicker": "By the numbers",
+      "title": "Real work, live on the web",
+      "items": [
+        {
+          "id": "s1",
+          "value": "4",
+          "label": "Live projects"
+        },
+        {
+          "id": "s2",
+          "value": "8",
+          "label": "Certificates"
+        },
+        {
+          "id": "s3",
+          "value": "8",
+          "label": "Achievements"
+        }
+      ]
+    }
+  },
+  "stats": {
+    "kicker": "بالأرقام",
+    "title": "شغل حقيقي على النت",
+    "items": [
+      {
+        "id": "s1",
+        "value": "4",
+        "label": "مشاريع لايف"
+      },
+      {
+        "id": "s2",
+        "value": "8",
+        "label": "شهادات"
+      },
+      {
+        "id": "s3",
+        "value": "8",
+        "label": "إنجازات"
+      }
+    ]
+  }
+}
